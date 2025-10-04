@@ -1,0 +1,19 @@
+{
+    "origin":  {
+                   "postalCode":  "40124"
+               },
+    "weight":  500,
+    "destination":  {
+                        "postalCode":  "46465"
+                    },
+    "isPickup":  true,
+    "services":  [
+                     "REG"
+                 ],
+    "isCod":  false,
+    "isUseInsurance":  true,
+    "packagePrice":  500000,
+    "logistics":  [
+                      "JNE"
+                  ]
+}
